@@ -8,3 +8,4 @@
 ### （6）、AOSP 知识库 https://github.com/aospbooks/aosp-internal-book/tree/main
 ### （7）、Android官方skill https://github.com/android/skills
 ### （8）、https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md
+### （9）、https://github.com/bojieli/ai-agent-book
