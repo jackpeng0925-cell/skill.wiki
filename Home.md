@@ -6,4 +6,5 @@
 ###  (4)、Android官网skill github https://github.com/android/skills/tree/main
 ### （5）、AOSP books https://aospbooks.github.io/aosp-internal-book/09-binder-ipc/
 ### （6）、AOSP 知识库 https://github.com/aospbooks/aosp-internal-book/tree/main
-### （6）、Android官方skill https://github.com/android/skills
+### （7）、Android官方skill https://github.com/android/skills
+### （8）、https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md
